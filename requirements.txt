@@ -1,0 +1,13 @@
+# --- Application Dependencies ---
+streamlit
+transformers
+torch
+torchaudio
+librosa
+pydub
+python-multipart
+
+# --- Training Dependencies ---
+datasets
+evaluate
+accelerate

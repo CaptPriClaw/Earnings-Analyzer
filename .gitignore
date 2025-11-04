@@ -1,0 +1,16 @@
+# Ignore the Python virtual environment
+/.venv
+
+# Ignore the downloaded model files (they are too big for GitHub)
+/models/
+
+# Ignore the training checkpoint folders
+/training_output/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore IDE files
+.idea/
+.vscode/
